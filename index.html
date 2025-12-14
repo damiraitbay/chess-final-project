@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Шахмат ойыны</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1><i class="fas fa-chess-board"></i> Шахмат ойыны</h1>
+            <p class="subtitle">Классикалық шахмат толық ережелерімен</p>
+        </header>
+
+        <div class="game-container">
+            <div class="board-section">
+                <div class="chessboard" id="chessboard">
+                    <!-- Шахмат тақтасы JavaScript арқылы жасалады -->
+                </div>
+            </div>
+
+            <div class="info-section">
+                <div class="player-info white-player current-player" id="white-player">
+                    <div>
+                        <div class="player-name">Ақ фигуралар</div>
+                        <div class="player-time" id="white-time">30:00</div>
+                    </div>
+                    <div class="player-status"></div>
+                </div>
+
+                <div class="player-info black-player" id="black-player">
+                    <div>
+                        <div class="player-name">Қара фигуралар</div>
+                        <div class="player-time" id="black-time">30:00</div>
+                    </div>
+                    <div class="player-status"></div>
+                </div>
+
+                <div class="game-status">
+                    <div class="status-text" id="game-status">Ақ фигуралардың жүрісі</div>
+                    <div id="game-info">Фигураны таңдау үшін басыңыз</div>
+                </div>
+
+                <div class="controls">
+                    <button class="btn btn-primary" id="new-game">
+                        <i class="fas fa-plus-circle"></i> Жаңа ойын
+                    </button>
+                    <button class="btn btn-secondary" id="undo-move">
+                        <i class="fas fa-undo"></i> Қайтару
+                    </button>
+                    <button class="btn btn-danger" id="reset-game">
+                        <i class="fas fa-redo"></i> Қалпына келтіру
+                    </button>
+                </div>
+
+                <div class="move-history">
+                    <h3>Жүріс тарихы</h3>
+                    <div class="moves-list" id="moves-list">
+                        <!-- Жүрістер тарихы мұнда көрсетіледі -->
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="rules-section">
+            <h2><i class="fas fa-book"></i> Шахмат ережелері</h2>
+            <div class="rules-grid">
+                <div class="rule-card">
+                    <h3><i class="fas fa-chess-king"></i> Патша</h3>
+                    <p>Кез келген бағытта бір шаршыға жылжи алады. Шахматта патшаны қорғау керек.</p>
+                </div>
+                <div class="rule-card">
+                    <h3><i class="fas fa-chess-queen"></i> Уәзір</h3>
+                    <p>Кез келген бағытта кез келген қашықтыққа жылжи алады (көлденең, тік, диагональ).</p>
+                </div>
+                <div class="rule-card">
+                    <h3><i class="fas fa-chess-rook"></i> Топ</h3>
+                    <p>Көлденең немесе тік бағытта кез келген қашықтыққа жылжи алады.</p>
+                </div>
+                <div class="rule-card">
+                    <h3><i class="fas fa-chess-bishop"></i> Піл</h3>
+                    <p>Диагональ бағытта кез келген қашықтыққа жылжи алады.</p>
+                </div>
+                <div class="rule-card">
+                    <h3><i class="fas fa-chess-knight"></i> Ат</h3>
+                    <p>"L" әрпі тәрізді жылжиды: бір қашықтықта екі шаршы, содан кейін бір шаршы перпендикуляр бағытта.</p>
+                </div>
+                <div class="rule-card">
+                    <h3><i class="fas fa-chess-pawn"></i> Пешка</h3>
+                    <p>Алға қарай бір шаршыға жылжиды, алғашқы жүрісінде екі шаршыға жылжи алады. Қарсыласты диагональ бағытта ұрады.</p>
+                </div>
+                <div class="rule-card">
+                    <h3><i class="fas fa-chess"></i> Арнайы жүрістер</h3>
+                    <p>Рокировка, пешка алмастыру, алғашқы жүрісте пешканың екі шаршыға секіруі және қарсылас пешканы өткел соғып алу мүмкіндігі бар.</p>
+                </div>
+                <div class="rule-card">
+                    <h3><i class="fas fa-flag"></i> Мат пен пат</h3>
+                    <p>Патша шах тұрған кезде оны қорғау мүмкін болмаса, бұл мат болады. Патша шах тұрмаса да, жүріс жасай алмаса, бұл пат болады.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+<script src="index.js"></script>
+</body>
+</html>
